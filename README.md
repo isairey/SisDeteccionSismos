@@ -70,7 +70,7 @@ sistema-sismos-java/
 
 1. Clonar el repositorio:
 ```bash
-git clone https://github.com/tuusuario/sistema-sismos-java.git
+git clone https://github.com/isairey/SisDeteccionSismos.git
 ```
 Abrir el proyecto en tu IDE
 Compilar el proyecto:
